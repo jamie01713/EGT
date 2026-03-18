@@ -35,9 +35,7 @@ micromamba create -n EGT                  \
 The following command runs the experiments declared in `run_xp2.sh`, which sweeps over several settings of the budget of arms, that the policy is allowed to interact with on every step and of the number of states.
 
 ```bash
-# from the root of the repo
-# micromamba run -n ucblcb sh ./run_xp1all.sh
-# micromamba run -n ucblcb sh ./run_xp1_lggt.sh
+
 micromamba run -n EGT sh ./run_xp2.sh
 ```
 
